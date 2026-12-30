@@ -40,13 +40,13 @@ From 1.8.0, Clipo keeps itself up to date. If you have an older version, install
 Run this in PowerShell from the folder with the file:
 
 ```powershell
-Get-FileHash .\Clipo-Setup-1.8.0.exe
+Get-FileHash .\Clipo-Setup-1.9.0.exe
 ```
 
 It should show:
 
 ```
-0e865b07da1e0bc92b3ce12aefe1b63f430824f7879c058236f6f5b39f6987c2
+5075cdab76de8b4b0aaaf53942461040a60e2f20c68e95cc003ce2a7af885a82
 ```
 
 </details>
